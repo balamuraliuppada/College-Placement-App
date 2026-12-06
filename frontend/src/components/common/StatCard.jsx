@@ -1,0 +1,1 @@
+export default function StatCard({ icon, label, value, trend, tone = 'blue' }) { return <div className="stat-card"><div className={`stat-icon ${tone}`}>{icon}</div><div><div className="stat-label">{label}</div><div className="stat-value">{value}</div>{trend && <div className="stat-trend">{trend}</div>}</div></div> }

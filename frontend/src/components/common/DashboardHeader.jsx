@@ -1,0 +1,1 @@
+export default function DashboardHeader({ eyebrow, title, text, action }) { return <div className="dashboard-header"><div><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p>{text}</p></div>{action}</div> }

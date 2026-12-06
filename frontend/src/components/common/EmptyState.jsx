@@ -1,0 +1,1 @@
+export default function EmptyState({ title = 'Nothing here yet', text = 'New activity will appear here.' }) { return <div className="empty-state"><div className="empty-dot">✦</div><h5>{title}</h5><p>{text}</p></div> }
