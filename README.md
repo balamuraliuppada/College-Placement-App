@@ -12,6 +12,23 @@ npm run dev
 
 Useful scripts: `npm run build`, `npm run lint`, and `npm test`.
 
+## Run the backend API
+
+The backend is an Express API in `backend/`. It runs with a development in-memory datastore by default, so MongoDB is not required for local testing.
+
+```bash
+cd backend
+npm install
+copy .env.example .env
+npm run dev
+```
+
+The API is available at `http://localhost:5000`. Check `GET /api/health` to verify it is running. To use MongoDB, set `USE_MEMORY_DB=false` and configure `MONGODB_URI` in `backend/.env`.
+
+Backend scripts: `npm start`, `npm run dev`, `npm test`, `npm run lint`, and `npm run seed`.
+
+Key API routes include `POST /api/auth/login`, `GET /api/auth/me`, `GET /api/stats`, `GET /api/drives`, `POST /api/drives`, `POST /api/applications`, and `PATCH /api/applications/:id/status`. Protected routes require `Authorization: Bearer <token>`.
+
 ## Demo accounts
 
 | Role | Email | Password |
